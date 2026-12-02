@@ -1,0 +1,6 @@
+{
+  "name": "NexaTube AI",
+  "description": "Ad-free video and music streaming player with background playback, Room library, and Gemini AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
